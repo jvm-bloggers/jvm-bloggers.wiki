@@ -69,7 +69,7 @@ Wanna help? Have any problems or questions? Please let me know! You can simply:
 * join [Gitter room](https://gitter.im/tdziurko/jvm-bloggers)
 * write an e-mail to GMail: jvmbloggers (at) (you know what).com :)
 * create an issue or comment on existing one 
-* for more details about contributing please read our [Contribution guide](CONTRIBUTING.md)
+* for more details about contributing please read our [Contribution guide](../CONTRIBUTING.md)
 
 
 **Important:** 
