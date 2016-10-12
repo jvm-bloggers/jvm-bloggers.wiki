@@ -69,7 +69,7 @@ Wanna help? Have any problems or questions? Please let me know! You can simply:
 * join [Slack](https://jvm-bloggers-slack.herokuapp.com/)
 * write an e-mail to GMail: jvmbloggers (at) (you know what).com :)
 * create an issue or comment on existing one 
-* for more details about contributing please read our [Contribution guide](../../blob/master/CONTRIBUTING.md)
+* for more details about contributing please read our [Contribution guide](../blob/master/CONTRIBUTING.md)
 
 
 **Important:** 
