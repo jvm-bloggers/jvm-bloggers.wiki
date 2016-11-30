@@ -15,15 +15,19 @@ Modify `spring.datasource.url` in `application-dev.yaml` file to point to your l
 
 #### Step 3:
 
+Add `127.0.0.1 jvm-bloggers-kafka` entry to your `/etc/hosts` (or `C:\Windows\System32\drivers\etc` if you are Win10 hardcore)
+
+#### Step 4:
+
 Execute Gradle `bootRun` task:
 
     ./gradlew  -Djasypt.encryptor.password=<SECRET_PASSWORD> -Dspring.profiles.active=dev bootRun
 
-#### Step 4:
+#### Step 5:
 
 Navigate to [http://localhost:8080/admin](http://localhost:8080/admin) and fill login form with any login and `<SECRET_PASSWORD>` (the password provided in the previous step)
 
-#### Step 5:
+#### Step 6:
 
 ## Local development setup: Option B (with Docker and Docker Compose)
 
