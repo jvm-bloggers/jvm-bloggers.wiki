@@ -6,7 +6,7 @@ You need a PostgreSQL instance with database (name: `jvm_bloggers`, user/passwor
 
 Note: You can run the database with Docker:
 
-    docker run --name jvm-bloggers-db -e POSTGRES_USER=jvm_bloggers -e POSTGRES_PASSWORD=jvm_bloggers -p 5432:5432 -d jvm-bloggers-db
+    docker run --name jvm-bloggers-db -e POSTGRES_USER=jvm_bloggers -e POSTGRES_PASSWORD=jvm_bloggers -p 5432:5432 -d postgres
 
 #### Step 2:
 
