@@ -11,7 +11,7 @@ Note: You can start this database with Docker:
 
 #### Step 2:
 
-Modify `spring.datasource.url` in `application-dev.yaml` file to point to your local database (it will be `jdbc:postgresql://localhost:5432/jvm_bloggers` in most cases) 
+Add `127.0.0.1 jvm-bloggers-db` entry to your `/etc/hosts` (or `C:\Windows\System32\drivers\etc` if you are Win10 hardcore)
 
 #### Step 3:
 
