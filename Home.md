@@ -2,30 +2,33 @@
  
 #### Step 1: 
 
-You need a running PostgreSQL instance with database (name: `jvm_bloggers`, user/password: `jvm_bloggers`/`jvm_bloggers`)
+You need a PostgreSQL instance with database (name: `jvm_bloggers`, user/password: `jvm_bloggers`/`jvm_bloggers`) running on default `5432` port.
 
+Note: You can run the database with Docker:
 
-Note: You can start this database with Docker:
-
-    docker run --name jvm-bloggers-db -e POSTGRES_USER=jvm_bloggers -e POSTGRES_PASSWORD=jvm_bloggers -p 5432:5432 -d postgres
+    docker run --name jvm-bloggers-db -e POSTGRES_USER=jvm_bloggers -e POSTGRES_PASSWORD=jvm_bloggers -p 5432:5432 -d jvm-bloggers-db
 
 #### Step 2:
 
-Add `127.0.0.1 jvm-bloggers-db` entry to your `/etc/hosts` (or `C:\Windows\System32\drivers\etc` if you are Win10 hardcore)
+You need an [Apache Kafka](https://kafka.apache.org) instance running on default `9092` port.
+
+Note: You can run the instance with Docker:
+
+    docker run --name jvm-bloggers-kafka -p 2181:2181 -p 9092:9092 spotify/kafka
 
 #### Step 3:
 
-Add `127.0.0.1 jvm-bloggers-kafka` entry to your `/etc/hosts` (or `C:\Windows\System32\drivers\etc` if you are Win10 hardcore)
+Add `127.0.0.1 jvm-bloggers-db jvm-bloggers-kafka` entry to your `/etc/hosts` (or `C:\Windows\System32\drivers\etc` if you are Win10 hardcore)
 
 #### Step 4:
 
 Execute Gradle `bootRun` task:
 
-    ./gradlew  -Djasypt.encryptor.password=<SECRET_PASSWORD> -Dspring.profiles.active=dev bootRun
+    ./gradlew  -Djasypt.encryptor.password=<YOUR_SECRET_PASSWORD> -Dspring.profiles.active=dev bootRun
 
 #### Step 5:
 
-Navigate to [http://localhost:8080/admin](http://localhost:8080/admin) and fill login form with any login and `<SECRET_PASSWORD>` (the password provided in the previous step)
+Navigate to [http://localhost:8080/admin](http://localhost:8080/admin) and fill login form with any login and `<YOUR_SECRET_PASSWORD>` (the password provided in the previous step)
 
 #### Step 6:
 
