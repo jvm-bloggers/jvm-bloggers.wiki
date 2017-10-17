@@ -1,4 +1,4 @@
-## Local development setup: Option A (without Docker Compose)
+## Local development setup: Option A
  
 #### Step 1: 
 
