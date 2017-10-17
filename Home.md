@@ -1,4 +1,4 @@
-## Local development setup: Option A
+## Local development setup:
  
 #### Step 1: 
 
