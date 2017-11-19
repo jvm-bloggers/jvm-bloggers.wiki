@@ -14,7 +14,7 @@ option 1) Execute Gradle `bootRun` task below:
 
     ./gradlew  -Djasypt.encryptor.password=<YOUR_SECRET_PASSWORD> -Dspring.profiles.active=dev bootRun
 
-option 2)  Run `JvmBloggersApplication from your IDE with two required parameters `jasypt.encryptor.password' and `spring.profiles.active=dev`. 
+option 2)  Run `JvmBloggersApplication from your IDE with two required parameters `jasypt.encryptor.password` and `spring.profiles.active=dev`. 
 
 #### Step 3:
 
