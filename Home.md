@@ -1,10 +1,15 @@
 ## Local development setup:
+
+#### Step 0:
+
+* JDK 12
+* your favourite IDE with Lombok plugin/add-on enabled
  
 #### Step 1: 
 
 You need a PostgreSQL instance with database (name: `jvm_bloggers`, user/password: `jvm_bloggers`/`jvm_bloggers`) running on default `5432` port.
 
-Note: You can either use standalone PosrgreSQL or run this the database with Docker:
+Note: You can either use standalone PostgreSQL or run this the database with Docker:
 
     docker run --name jvm-bloggers-db -e POSTGRES_USER=jvm_bloggers -e POSTGRES_PASSWORD=jvm_bloggers -p 5432:5432 -d postgres
 
@@ -24,7 +29,7 @@ Navigate to [http://localhost:8080/admin](http://localhost:8080/admin) and fill 
 
 Wanna help? Have any problems or questions? Please let me know! You can simply:
 
-* join [JVM Poland Slack](https://jvm-poland-slackin.herokuapp.com/) and see [#jvm-bloggers](https://jvm-poland.slack.com/messages/C4R5VSNP9) channel
+* join [JVM Poland Slack]
 * write an e-mail to GMail: jvmbloggers (at) (you know what).com :)
 * create an issue or comment on existing one 
 * for more details about contributing please read our [Contribution guide](../blob/master/CONTRIBUTING.md)
@@ -32,7 +37,7 @@ Wanna help? Have any problems or questions? Please let me know! You can simply:
 
 **Important:** 
 
-1. Before coding please comment on issue that you will be working on so we do not duplicate efforts :)
+1. Before coding please comment on the issue that you will be working on so we do not duplicate efforts :)
 2. PR with code cleanups are also welcome :)
 
-This is a community driven open source project, so any help is appreciated!
+This is a community-driven open source project, so any help is appreciated!
