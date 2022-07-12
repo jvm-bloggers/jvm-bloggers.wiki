@@ -2,7 +2,7 @@
 
 #### Step 0:
 
-* JDK 12
+* JDK 17
 * your favourite IDE with Lombok plugin/add-on enabled
  
 #### Step 1: 
@@ -17,9 +17,10 @@ Note: You can either use standalone PostgreSQL or run this the database with Doc
 
 option 1) Execute Gradle `bootRun` task below:
 
-    ./gradlew  -Djasypt.encryptor.password=<YOUR_SECRET_PASSWORD> -Dspring.profiles.active=dev bootRun
+    ./gradlew  -Djasypt.encryptor.password=<YOUR_SECRET_PASSWORD> -Dspring.profiles.active=dev 
+    -Dwicket.ioc.useByteBuddy=true bootRun
 
-option 2)  Run `JvmBloggersApplication` from your IDE with two required parameters `jasypt.encryptor.password` and `spring.profiles.active=dev`. 
+option 2)  Run `JvmBloggersApplication` from your IDE with three required parameters `jasypt.encryptor.password`, `spring.profiles.active=dev` and `wicket.ioc.useByteBuddy=true`. 
 
 #### Step 3:
 
